@@ -1,29 +1,37 @@
 {
   "shows": {
-    "PRHN|260446|20261229|GOLD + 3D GlassL": {
+    "PRHN|260450|20261230|GOLD + 3D GlassL": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:00 AM",
+      "date": "20261230",
+      "cat": "GOLD + 3D GlassL",
+      "price": "400.00",
+      "status": "3"
+    },
+    "PRHN|260452|20261230|GOLD + 3D GlassL": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "02:15 PM",
-      "date": "20261229",
+      "date": "20261230",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
       "status": "2"
     },
-    "PRHN|260448|20261229|GOLD + 3D GlassL": {
+    "PRHN|260454|20261230|GOLD + 3D GlassL": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:30 PM",
-      "date": "20261229",
+      "date": "20261230",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
       "status": "2"
     }
   },
   "dates": {
-    "20261229": "BOOKABLE",
-    "20261230": "AVAILABLE",
+    "20261230": "BOOKABLE",
     "20261231": "AVAILABLE",
-    "20270101": "NOT_OPEN",
-    "20270102": "NOT_OPEN",
-    "20270103": "NOT_OPEN",
-    "20270104": "NOT_OPEN"
+    "20270101": "AVAILABLE",
+    "20270102": "AVAILABLE",
+    "20270103": "AVAILABLE",
+    "20270104": "NOT_OPEN",
+    "20270105": "NOT_OPEN"
   }
 }
